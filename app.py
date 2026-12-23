@@ -1,0 +1,1 @@
+print("Hello, prgm10")
